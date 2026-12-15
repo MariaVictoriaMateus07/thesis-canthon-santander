@@ -1,0 +1,10 @@
+# Data are not distributed with the code
+data/
+
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+renv/library/
+renv/staging/
